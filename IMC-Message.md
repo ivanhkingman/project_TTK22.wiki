@@ -1,5 +1,5 @@
 <div class="section" id="bottom-up-search">
-<span id="bottomupsearch"></span><h2>Bottom Up Search<a class="headerlink" href="#bottom-up-search" title="Permalink to this headline">¶</a></h2>
+<span id="bottomupsearch"></span><h2>Bottom Up Search<a class="headerlink" href="#bottom-up-search" title="Permalink to this headline"></a></h2>
 <p>Bottom Up Search</p>
 <ul class="simple">
 <li>Abbreviation: BottomUpSearch</li>
