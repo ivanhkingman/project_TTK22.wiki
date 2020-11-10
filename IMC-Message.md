@@ -1,22 +1,22 @@
 The bottomUpSearch IMC Message has the following structure
 
 <div class="section" id="bottom-up-search">
-<span id="bottomupsearch"></span><h2>Bottom Up Search<a class="headerlink" href="#bottom-up-search" title="Permalink to this headline"></a></h2>
+<span id="bottomupsearch"></span><h2>Bottom Up Search<a class="headerlink" href="#bottom-up-search" title="Permalink to this headline">¶</a></h2>
 <p>Bottom Up Search</p>
 <ul class="simple">
 <li>Abbreviation: BottomUpSearch</li>
 <li>Identification Number: 497</li>
-<li>Payload Size: 54+  bytes</li>
-<li>Message Size: 76+  bytes</li>
+<li>Payload Size: 68+  bytes</li>
+<li>Message Size: 90+  bytes</li>
 </ul>
 <table border="1" class="docutils">
 <colgroup>
-<col width="18%" />
+<col width="14%" />
 <col width="8%" />
-<col width="15%" />
-<col width="6%" />
-<col width="37%" />
-<col width="15%" />
+<col width="12%" />
+<col width="5%" />
+<col width="50%" />
+<col width="12%" />
 </colgroup>
 <thead valign="bottom">
 <tr class="row-odd"><th class="head">Name</th>
@@ -112,7 +112,31 @@ the value spans from 0 to 2 Pi.</td>
 <td>min=-1,
 max=6.283185307179586</td>
 </tr>
-<tr class="row-even"><td>Custom settings for maneuver</td>
+<tr class="row-even"><td>Pitch Threshold</td>
+<td>pitch_thresh</td>
+<td><em>rad</em></td>
+<td>fp64_t</td>
+<td>The theha Euler angle threshold for which the vehicle should
+enable thrust while floating to the surface. Use ‘-1’ for this field to never enable thrust while ascending.
+Otherwize the value spans from 0 to 2 Pi.</td>
+<td>min=-1,
+max=6.283185307179586</td>
+</tr>
+<tr class="row-odd"><td>RPM</td>
+<td>rpm</td>
+<td><em>-</em></td>
+<td>fp32_t</td>
+<td>The maneuver RPM reference when enabling thrust for controlling pitch angle during ascent.</td>
+<td>Same as field type</td>
+</tr>
+<tr class="row-even"><td>Thrust Duration</td>
+<td>thrust_duration</td>
+<td><em>s</em></td>
+<td>uint16_t</td>
+<td>The duration thrust is enabled once the pitch threshold is reached.</td>
+<td>Same as field type</td>
+</tr>
+<tr class="row-odd"><td>Custom settings for maneuver</td>
 <td>custom</td>
 <td><em>TupleList</em></td>
 <td>plaintext</td>
