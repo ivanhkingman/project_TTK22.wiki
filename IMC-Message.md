@@ -6,17 +6,17 @@ The bottomUpSearch IMC Message has the following structure
 <ul class="simple">
 <li>Abbreviation: BottomUpSearch</li>
 <li>Identification Number: 497</li>
-<li>Payload Size: 66+  bytes</li>
-<li>Message Size: 88+  bytes</li>
+<li>Payload Size: 80+  bytes</li>
+<li>Message Size: 102+  bytes</li>
 </ul>
 <table border="1" class="docutils">
 <colgroup>
-<col width="14%" />
-<col width="9%" />
 <col width="12%" />
-<col width="5%" />
-<col width="48%" />
-<col width="12%" />
+<col width="8%" />
+<col width="11%" />
+<col width="4%" />
+<col width="55%" />
+<col width="11%" />
 </colgroup>
 <thead valign="bottom">
 <tr class="row-odd"><th class="head">Name</th>
@@ -129,7 +129,30 @@ max=6.283185307179586</td>
 <td>The target depth value for which the task is considered complete.</td>
 <td>Same as field type</td>
 </tr>
-<tr class="row-even"><td>Custom settings for maneuver</td>
+<tr class="row-even"><td>Thrust Duration</td>
+<td>thrust_duration</td>
+<td><em>s</em></td>
+<td>uint16_t</td>
+<td>The duration for which thrust should be enabled once the vehicle pitch falls below the pitch threshold.</td>
+<td>Same as field type</td>
+</tr>
+<tr class="row-odd"><td>Pitch Threshold</td>
+<td>pitch_threshold</td>
+<td><em>rad</em></td>
+<td>fp64_t</td>
+<td>The lower pitch threshold for enabling thrust. When the vehicle pitch falls below this value, a set length thrust burst is activated.</td>
+<td>min=0,
+max=6.283185307179586</td>
+</tr>
+<tr class="row-even"><td>Burst RPM</td>
+<td>burst_rpm</td>
+<td><em>-</em></td>
+<td>fp32_t</td>
+<td>The RPM value for thrust bursts.</td>
+<td>min=0,
+max=1000</td>
+</tr>
+<tr class="row-odd"><td>Custom settings for maneuver</td>
 <td>custom</td>
 <td><em>TupleList</em></td>
 <td>plaintext</td>
